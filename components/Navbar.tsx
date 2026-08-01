@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { Menu, X, Download } from "lucide-react";
 import { nav } from "@/lib/data";
 import ThemeToggle from "@/components/ThemeToggle";
+import { TextLoop } from "@/components/motion-primitives/text-loop";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -24,8 +25,32 @@ export default function Navbar() {
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-10">
-        <a href="#home" className="font-display text-2xl font-bold tracking-tight text-ink">
-          Manan<span className="text-amber">.</span>
+        <a href="#contact" className="inline-flex items-center gap-1.5">
+          <span className="inline-flex whitespace-pre-wrap text-sm text-ink-muted font-bold">
+            Open to{" "}
+            <TextLoop
+              className="inline-block w-[15ch] overflow-y-clip text-left text-amber font-bold"
+              transition={{
+                type: "spring",
+                stiffness: 900,
+                damping: 80,
+                mass: 10,
+              }}
+              variants={{
+                initial: {
+                  y: 20,
+                  rotateX: 90,
+                  opacity: 0,
+                  filter: "blur(4px)",
+                },
+                animate: { y: 0, rotateX: 0, opacity: 1, filter: "blur(0px)" },
+                exit: { y: -20, rotateX: -90, opacity: 0, filter: "blur(4px)" },
+              }}
+            >
+              <span>work</span>
+              <span>immediate joining</span>
+            </TextLoop>
+          </span>
         </a>
 
         <ul className="hidden items-center gap-9 md:flex">

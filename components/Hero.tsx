@@ -3,6 +3,8 @@
 import { Github, Linkedin, Mail } from "lucide-react";
 import { profile } from "@/lib/data";
 import PhotoFrame from "@/components/PhotoFrame";
+import { TextEffect } from "@/components/motion-primitives/text-effect";
+import { TextRoll } from "@/components/motion-primitives/text-roll";
 
 export default function Hero() {
   return (
@@ -15,37 +17,75 @@ export default function Hero() {
 
       <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-6 lg:grid-cols-[1fr_0.9fr] lg:gap-10 lg:px-10">
         {/* Photo: shown first on mobile (small, contained), second on desktop */}
-        <div className="relative order-1 flex justify-center animate-fadeUp lg:order-2 lg:justify-center [animation-delay:150ms]">
-          {/* <svg
-            className="pointer-events-none absolute -right-4 -top-6 -z-10 h-[115%] w-[115%] text-base-raised lg:-right-6 lg:-top-10"
-            viewBox="0 0 500 600"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <path
-              d="M120 40C200 10 320 0 380 60C440 120 400 180 430 250C460 320 500 360 460 430C420 500 320 480 250 520C180 560 100 590 60 530C20 470 60 420 40 350C20 280 -20 230 20 160C60 90 60 65 120 40Z"
-              fill="currentColor"
-            />
-          </svg> */}
+        <div className="relative order-1 flex justify-center animate-fade-up lg:order-2 lg:justify-center ">
           <PhotoFrame className="max-w-[190px] sm:max-w-[260px] lg:max-w-md" />
         </div>
 
         {/* Copy: shown second on mobile, first on desktop */}
-        <div className="order-2 animate-fadeUp text-center lg:order-1 lg:text-left">
+        <div className="order-2 animate-fade-up text-center lg:order-1 lg:text-left">
           <p className="eyebrow mb-6 flex items-center justify-center gap-3 text-xs font-semibold text-ink-muted lg:justify-start">
             <span className="h-px w-8 bg-ink-faint" />
-            HELLO
+            <TextRoll>HELLO</TextRoll>
           </p>
 
           <h1 className="font-display text-[2.25rem] font-bold leading-[1.05] text-ink sm:text-5xl lg:text-[4.2rem]">
-            I&apos;m <span className="text-amber">Manan</span> Patel
+            <TextEffect
+              per="char"
+              preset="fade"
+              as="span"
+              speedReveal={0.2}
+              speedSegment={1.2}
+            >
+              {"I'm "}
+            </TextEffect>
+            <TextEffect
+              per="char"
+              preset="slide"
+              as="span"
+              className="text-amber"
+              speedReveal={0.2}
+              speedSegment={1.2}
+            >
+              Manan
+            </TextEffect>{" "}
+            <TextEffect
+              per="char"
+              preset="fade"
+              as="span"
+              speedReveal={0.2}
+              speedSegment={1.2}
+            >
+              Patel
+            </TextEffect>
           </h1>
 
           <p className="mx-auto mt-6 max-w-md text-[15px] leading-relaxed text-ink-muted lg:mx-0">
-            This is <span className="text-ink">Manan Patel</span>, Software
-            Engineer and Full-Stack Web Developer specializing in Node.js,
-            React &amp; Next.js, based in Ahmedabad, India — open to
-            opportunities anywhere in the world.
+            <TextEffect
+              per="word"
+              as="span"
+              segmentWrapperClassName="overflow-hidden inline-block"
+              variants={{
+                container: {
+                  hidden: { opacity: 0 },
+                  visible: {
+                    opacity: 1,
+                    transition: { staggerChildren: 0.03 },
+                  },
+                },
+                item: {
+                  hidden: { opacity: 0, y: 16 },
+                  visible: {
+                    opacity: 1,
+                    y: 0,
+                    transition: { duration: 0.35 },
+                  },
+                },
+              }}
+            >
+              {
+                "Software Engineer and Full-Stack Web Developer specializing in Node.js, React & Next.js, based in Ahmedabad, India — open to opportunities anywhere in the world."
+              }
+            </TextEffect>
           </p>
 
           <div className="mt-8 lg:mt-10">
