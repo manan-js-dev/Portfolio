@@ -40,7 +40,7 @@ components/
 lib/
   data.ts           # ALL editable content lives here
 public/
-  resume.pdf        # your CV, served for the "Download CV" buttons
+  Manan_28_07_2026.pdf        # your CV, served for the "Download CV" buttons
 ```
 
 ## Editing content
@@ -49,7 +49,7 @@ Everything text-based — name, summary, skills, projects, experience, education
 contact info — lives in **`lib/data.ts`**. Change it there and it updates everywhere
 it's used, no need to touch component files.
 
-To swap the résumé PDF, replace `public/resume.pdf` with your own file (keep the
+To swap the résumé PDF, replace `public/Manan_28_07_2026.pdf` with your own file (keep the
 same filename, or update the `href` in `Navbar.tsx`, `Hero.tsx`, and `CTA.tsx`).
 
 ## Design system

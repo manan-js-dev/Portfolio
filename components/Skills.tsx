@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { skills } from "@/lib/data";
+import Reveal from "@/components/motion/reveal";
 
 export default function Skills() {
   const ref = useRef<HTMLDivElement>(null);
@@ -23,14 +24,18 @@ export default function Skills() {
   return (
     <section id="skills" className="bg-base-panel py-28">
       <div className="mx-auto max-w-6xl px-6">
-        <p className="eyebrow mb-3 flex items-center gap-3 text-sm text-teal">
-          <span className="section-num text-amber">02</span>
-          <span className="h-px w-8 bg-teal/60" />
-          Skills
-        </p>
-        <h2 className="mb-14 max-w-xl font-display text-3xl font-semibold text-ink sm:text-4xl">
-          Proficiency, measured in shipped features.
-        </h2>
+        <Reveal>
+          <p className="eyebrow mb-3 flex items-center gap-3 text-sm text-teal">
+            <span className="section-num text-amber">02</span>
+            <span className="h-px w-8 bg-teal/60" />
+            Skills
+          </p>
+        </Reveal>
+        <Reveal>
+          <h2 className="mb-14 max-w-xl font-display text-3xl font-semibold text-ink sm:text-4xl">
+            Proficiency, measured in shipped features.
+          </h2>
+        </Reveal>
 
         <div ref={ref} className="grid gap-x-16 gap-y-8 md:grid-cols-2">
           {skills.map((skill, i) => (

@@ -30,7 +30,7 @@ export default function Footer() {
             <Mail size={16} />
           </a>
           <a
-            href="#"
+            href={profile.githubUrl}
             aria-label="GitHub"
             className="text-ink-faint transition-colors hover:text-amber"
           >

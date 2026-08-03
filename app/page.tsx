@@ -9,6 +9,7 @@ import Competencies from "@/components/Competencies";
 import TechStack from "@/components/TechStack";
 import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
+import LiveProjects from "@/components/LiveProjects";
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
       <Skills />
       <Expertise />
       <Projects />
+      <LiveProjects />
       <Resume />
       <Competencies />
       <TechStack />

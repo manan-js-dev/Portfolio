@@ -5,6 +5,7 @@ import { profile } from "@/lib/data";
 import PhotoFrame from "@/components/PhotoFrame";
 import { TextEffect } from "@/components/motion-primitives/text-effect";
 import { TextRoll } from "@/components/motion-primitives/text-roll";
+import { Tilt } from "@/components/motion-primitives/tilt";
 
 export default function Hero() {
   return (
@@ -18,7 +19,10 @@ export default function Hero() {
       <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-6 lg:grid-cols-[1fr_0.9fr] lg:gap-10 lg:px-10">
         {/* Photo: shown first on mobile (small, contained), second on desktop */}
         <div className="relative order-1 flex justify-center animate-fade-up lg:order-2 lg:justify-center ">
-          <PhotoFrame className="max-w-[190px] sm:max-w-[260px] lg:max-w-md" />
+          <Tilt rotationFactor={8} isRevese>
+            <PhotoFrame className="max-w-[190px] sm:max-w-[260px] lg:max-w-md" />
+          </Tilt>
+          {/* <PhotoFrame className="max-w-[190px] sm:max-w-[260px] lg:max-w-md" /> */}
         </div>
 
         {/* Copy: shown second on mobile, first on desktop */}
@@ -83,14 +87,14 @@ export default function Hero() {
               }}
             >
               {
-                "Software Engineer and Full-Stack Web Developer specializing in Node.js, React & Next.js, based in Ahmedabad, India — open to opportunities anywhere in the world."
+                "Full-Stack Engineer with 3+ years of experience building high-performance web applications using Node.js, React, Next.js, and AI integrations. Focused on clean architecture, API design, and scalable web solutions available globally."
               }
             </TextEffect>
           </p>
 
           <div className="mt-8 lg:mt-10">
             <a
-              href="/resume.pdf"
+              href="/Manan_28_07_2026.pdf"
               download
               className="inline-block rounded-sm bg-ink px-7 py-4 text-[13px] font-bold tracking-wide text-base transition-transform hover:-translate-y-0.5"
             >
@@ -104,25 +108,25 @@ export default function Hero() {
               target="_blank"
               rel="noreferrer"
               aria-label="LinkedIn"
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-base-border text-ink-faint transition-colors hover:border-amber/50 hover:text-amber"
+              className="flex h-12 w-12 items-center justify-center rounded-full border border-base-border text-ink-faint transition-colors hover:border-amber/50 hover:text-amber"
             >
-              <Linkedin size={15} />
+              <Linkedin size={20} />
             </a>
 
             <a
               href={`mailto:${profile.email}`}
               aria-label="Email"
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-base-border text-ink-faint transition-colors hover:border-amber/50 hover:text-amber"
+              className="flex h-12 w-12 items-center justify-center rounded-full border border-base-border text-ink-faint transition-colors hover:border-amber/50 hover:text-amber"
             >
-              <Mail size={15} />
+              <Mail size={20} />
             </a>
 
             <a
-              href="#"
+              href={profile.githubUrl}
               aria-label="GitHub"
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-base-border text-ink-faint transition-colors hover:border-amber/50 hover:text-amber"
+              className="flex h-12 w-12 items-center justify-center rounded-full border border-base-border text-ink-faint transition-colors hover:border-amber/50 hover:text-amber"
             >
-              <Github size={15} />
+              <Github size={20} />
             </a>
           </div>
         </div>

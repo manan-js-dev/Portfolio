@@ -69,7 +69,7 @@ export default function Navbar() {
         <div className="hidden items-center gap-5 md:flex">
           <ThemeToggle />
           <a
-            href="/resume.pdf"
+            href="/Manan_28_07_2026.pdf"
             download
             className="flex items-center gap-2 rounded-sm bg-ink px-5 py-2.5 text-[12px] font-semibold text-base transition-transform hover:-translate-y-0.5"
           >
@@ -106,7 +106,7 @@ export default function Navbar() {
             ))}
           </ul>
           <a
-            href="/resume.pdf"
+            href="/Manan_28_07_2026.pdf"
             download
             className="mt-6 flex w-full items-center justify-center gap-2 rounded-sm bg-ink px-4 py-3 text-sm font-semibold text-base"
           >
