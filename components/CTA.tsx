@@ -40,7 +40,7 @@ export default function CTA() {
               Say hello
             </a>
             <a
-              href="/Manan_28_07_2026.pdf"
+              href="/Manan_04_08_2026.pdf"
               download
               className="rounded-sm border border-base-border px-7 py-3.5 text-sm font-medium text-ink transition-colors hover:border-amber/50 hover:text-amber"
             >

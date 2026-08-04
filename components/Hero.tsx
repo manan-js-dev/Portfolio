@@ -94,7 +94,7 @@ export default function Hero() {
 
           <div className="mt-8 lg:mt-10">
             <a
-              href="/Manan_28_07_2026.pdf"
+              href="/Manan_04_08_2026.pdf"
               download
               className="inline-block rounded-sm bg-ink px-7 py-4 text-[13px] font-bold tracking-wide text-base transition-transform hover:-translate-y-0.5"
             >
