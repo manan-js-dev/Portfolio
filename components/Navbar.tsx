@@ -47,7 +47,7 @@ export default function Navbar() {
                 exit: { y: -20, rotateX: -90, opacity: 0, filter: "blur(4px)" },
               }}
             >
-              <span>work</span>
+              <span style={{ color: "#00c32a" }}>work</span>
               <span>immediate joining</span>
             </TextLoop>
           </span>

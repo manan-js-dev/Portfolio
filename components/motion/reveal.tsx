@@ -17,7 +17,7 @@ export default function Reveal({
   className,
   delay = 0,
   y = 28,
-  once = true,
+  once = false, // ← changed from true: replay on every scroll pass, both directions
   duration = 0.6,
 }: RevealProps) {
   const ref = useRef(null);
