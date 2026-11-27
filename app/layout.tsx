@@ -4,13 +4,13 @@ import { ThemeProvider } from "@/components/ThemeProvider";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://portfolio-ecru-two-45.vercel.app"),
-  title: "Manan Patel — Software Engineer & Full-Stack Web Developer",
+  title: "Manan Patel — Software Engineer & AI Engineer",
   description:
-    "Full-stack web developer specializing in Node.js, React.js, Next.js and TypeScript — building scalable APIs and AI-powered web applications.",
+    "Software Engineer building full-stack and AI-powered applications with Python, Node.js, React, TypeScript, RAG, and LangGraph.",
   openGraph: {
-    title: "Manan Patel — Software Engineer & Full-Stack Web Developer",
+    title: "Manan Patel — Software Engineer & AI Engineer",
     description:
-      "Full-stack web developer specializing in Node.js, React.js, Next.js and TypeScript — building scalable APIs and AI-powered web applications.",
+      "Software Engineer building full-stack and AI-powered applications with Python, Node.js, React, TypeScript, RAG, and LangGraph.",
     url: "https://portfolio-ecru-two-45.vercel.app",
     siteName: "Manan Patel — Portfolio",
     images: [
@@ -26,9 +26,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Manan Patel — Software Engineer & Full-Stack Web Developer",
+    title: "Manan Patel — Software Engineer & AI Engineer",
     description:
-      "Full-stack web developer specializing in Node.js, React.js, Next.js and TypeScript.",
+      "Software Engineer building full-stack and AI-powered applications with Python, Node.js, React, TypeScript, RAG, and LangGraph.",
     images: ["/og-image.png"],
   },
 };

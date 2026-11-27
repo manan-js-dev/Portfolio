@@ -32,13 +32,13 @@ app/
   apple-icon.png              # iOS home screen icon (180×180)
 
 components/
-  Navbar.tsx               # sticky nav + mobile menu + resume download + theme toggle
+  Navbar.tsx               # sticky nav + mobile menu + current CV download + theme toggle
   Hero.tsx                  # intro with the "code editor" signature element
   PhotoFrame.tsx             # profile photo with graceful fallback if none uploaded
   About.tsx                  # bio + stats card, scroll-revealed
   Skills.tsx                 # animated skill bars (own IntersectionObserver)
   Expertise.tsx               # 4 area-of-focus cards
-  Projects.tsx                 # BAIT / REACH Media / Vehya / BYPT Hub case studies
+  Projects.tsx                 # CV projects and personal projects
   LiveProjects.tsx               # Milanam & Alap — live demo showcase
   Resume.tsx                      # education + experience timelines
   Competencies.tsx                 # core-competency grid
@@ -59,7 +59,7 @@ lib/
                           # experience, education, competencies, liveProjects, nav
 
 public/
-  Manan_04_08_2026.pdf     # your CV, served for the "Download CV" buttons
+  Manan_27_11_2026.pdf     # current CV, served for the "Download CV" buttons
   profile.jpg                # your photo (PhotoFrame falls back to a placeholder if missing)
 ```
 
@@ -69,8 +69,8 @@ Everything text-based — name, summary, skills, projects, experience, education
 contact info, and the two live-project showcases — lives in **`lib/data.ts`**.
 Change it there and it updates everywhere it's used, no need to touch component files.
 
-To swap the résumé PDF, replace `public/Manan_04_08_2026.pdf` with your own file
-(keep the same filename, or update the `href` in `Navbar.tsx`, `Hero.tsx`, and `CTA.tsx`).
+To swap the résumé PDF, replace `public/Manan_27_11_2026.pdf` and update
+`profile.resumeUrl` in `lib/data.ts` if you change its filename.
 
 To swap your photo, drop an image at `public/profile.jpg` — `PhotoFrame.tsx` picks it
 up automatically with no code change; it shows a placeholder card if the file's missing.
@@ -99,8 +99,8 @@ Two complementary approaches, used for different jobs:
   Resume, Competencies, and CTA. Fires once when scrolled into view — not on mount.
 - **`motion-primitives/*`** — used sparingly, only where text itself needs a
   character/word-level effect: the hero heading (`TextEffect`), the "HELLO" eyebrow
-  hover flip (`TextRoll`), and the rotating "Open to work / immediate joining"
-  status in the navbar (`TextLoop`). **Not used for justified body paragraphs** —
+  hover flip (`TextRoll`), and the rotating AI/full-stack focus in the navbar
+  (`TextLoop`). **Not used for justified body paragraphs** —
   splitting text per-word breaks `text-justify` by design (each word becomes its
   own atomic inline-block box), so justified copy uses plain text + `<Reveal>` instead.
 

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { Menu, X, Download } from "lucide-react";
-import { nav } from "@/lib/data";
+import { nav, profile } from "@/lib/data";
 import ThemeToggle from "@/components/ThemeToggle";
 import { TextLoop } from "@/components/motion-primitives/text-loop";
 
@@ -27,7 +27,7 @@ export default function Navbar() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-10">
         <a href="#contact" className="inline-flex items-center gap-1.5">
           <span className="inline-flex whitespace-pre-wrap text-sm text-ink-muted font-bold">
-            Open to{" "}
+            Building{" "}
             <TextLoop
               className="inline-block w-[15ch] overflow-y-clip text-left text-amber font-bold"
               transition={{
@@ -47,8 +47,8 @@ export default function Navbar() {
                 exit: { y: -20, rotateX: -90, opacity: 0, filter: "blur(4px)" },
               }}
             >
-              <span style={{ color: "#00c32a" }}>work</span>
-              <span>immediate joining</span>
+              <span style={{ color: "#00c32a" }}>AI applications</span>
+              <span>full-stack products</span>
             </TextLoop>
           </span>
         </a>
@@ -69,7 +69,7 @@ export default function Navbar() {
         <div className="hidden items-center gap-5 md:flex">
           <ThemeToggle />
           <a
-            href="/Manan_04_08_2026.pdf"
+            href={profile.resumeUrl}
             download
             className="flex items-center gap-2 rounded-sm bg-ink px-5 py-2.5 text-[12px] font-semibold text-base transition-transform hover:-translate-y-0.5"
           >
@@ -106,7 +106,7 @@ export default function Navbar() {
             ))}
           </ul>
           <a
-            href="/Manan_04_08_2026.pdf"
+            href={profile.resumeUrl}
             download
             className="mt-6 flex w-full items-center justify-center gap-2 rounded-sm bg-ink px-4 py-3 text-sm font-semibold text-base"
           >

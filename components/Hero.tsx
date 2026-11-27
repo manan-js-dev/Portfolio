@@ -86,15 +86,13 @@ export default function Hero() {
                 },
               }}
             >
-              {
-                "Full-Stack Engineer with 3+ years of experience building high-performance web applications using Node.js, React, Next.js, and AI integrations. Focused on clean architecture, API design, and scalable web solutions available globally."
-              }
+              {profile.summary}
             </TextEffect>
           </p>
 
           <div className="mt-8 lg:mt-10">
             <a
-              href="/Manan_04_08_2026.pdf"
+              href={profile.resumeUrl}
               download
               className="inline-block rounded-sm bg-ink px-7 py-4 text-[13px] font-bold tracking-wide text-base transition-transform hover:-translate-y-0.5"
             >
