@@ -1,8 +1,8 @@
 export const profile = {
   name: "Manan Patel",
   role: "Software Engineer",
-  tagline: "Full-Stack & AI Engineer",
-  focus: "Python · Node.js · React · TypeScript · RAG · LangGraph",
+  tagline: "Full-Stack Web Developer",
+  focus: "Node.js · React.js · Next.js · TypeScript",
   location: "Ahmedabad, Gujarat, India",
   email: "manan.js.dev@gmail.com",
   phone: "+91 95370 31679",
@@ -10,51 +10,54 @@ export const profile = {
   github: "github.com/manan-js-dev",
   githubUrl: "https://github.com/manan-js-dev",
   linkedinUrl: "https://linkedin.com/in/manan-patel-dev",
-  resumeUrl: "/Manan_27_11_2026.pdf",
   summary:
-    "Software Engineer with 5+ years of experience building full-stack applications and AI-powered solutions with Python, Node.js, React, TypeScript, RAG, and LangGraph.",
+    "Results-driven JavaScript developer with 3+ years of experience building scalable backend systems, RESTful APIs, and AI-powered web applications. I migrate legacy codebases to modern TypeScript stacks, tune databases for speed, and wire up AI, real-time, and messaging services that real users depend on.",
   summaryLong:
-    "I build full-stack software and AI-powered applications, working across Python, Node.js, React, and TypeScript. My work spans backend systems, modern web experiences, and AI workflows using retrieval-augmented generation (RAG) and LangGraph.",
+    "I build across the stack using JavaScript (ES6+), TypeScript, Node.js, Express.js, React.js, Next.js, MongoDB, and MySQL. My focus centers on clean architecture, optimized API endpoints, and scalable application flows—backed by Jest testing, strict code reviews, and Agile workflows to ensure software performs under real-world conditions",
   summaryLonger:
-    "My experience includes an automated payroll and intelligent invoice verification system, the REACH Media digital signage platform, and the BAIT real-estate application. I also build personal projects including AI Chef, a university bus transport management system, Alap, and Milanam.",
+    "Throughout my experience at ByPeople Technologies, I have spearheaded the migration of legacy PHP platforms to modern TypeScript stacks, built real-time communication modules with Agora SDK and Firebase, integrated OpenAI assistants into live client apps, and optimized high-traffic database queries. I place equal value on clean code design and delivering end-to-end features that perform reliably in production.",
 };
 
 export const stats = [
-  { value: "5+", label: "years of experience" },
-  { value: "6", label: "core technologies" },
-  { value: "3", label: "featured professional projects" },
-  { value: "4", label: "personal projects" },
+  { value: "3+", label: "years shipping production code" },
+  { value: "40%", label: "engagement lift from an AI assistant" },
+  { value: "30%", label: "faster API response times" },
+  { value: "4", label: "production platforms shipped" },
 ];
 
 export const skills = [
-  { category: "Languages & Frameworks", items: ["Python", "Node.js", "React", "TypeScript"] },
-  { category: "AI Engineering", items: ["RAG", "LangGraph"] },
+  { label: "JavaScript / TypeScript", value: 95 },
+  { label: "React.js / Next.js", value: 92 },
+  { label: "Node.js / Express.js", value: 90 },
+  { label: "MongoDB / MySQL", value: 85 },
+  { label: "REST API Design & JWT Auth", value: 90 },
+  { label: "Testing (Jest) & Debugging", value: 82 },
 ];
 
 export const expertise = [
   {
-    title: "AI Engineering",
+    title: "Backend Engineering",
     tag: "01",
     description:
-      "AI-powered application development using retrieval-augmented generation (RAG) and LangGraph.",
+      "RESTful APIs in Node.js & Express.js with JWT auth, role-based access control, and microservice-minded architecture.",
   },
   {
-    title: "Backend Development",
+    title: "Frontend Engineering",
     tag: "02",
     description:
-      "Backend application development with Python and Node.js, from core workflows to integrated services.",
+      "React.js and Next.js interfaces with Redux, reusable component libraries, and responsive, production-grade UI.",
   },
   {
-    title: "Full-Stack Development",
+    title: "Database Performance",
     tag: "03",
     description:
-      "Building end-to-end web applications with React and TypeScript.",
+      "MongoDB aggregation & indexing, MySQL query tuning and stored procedures — schemas designed to stay fast under load.",
   },
   {
-    title: "Product Engineering",
+    title: "AI & Real-Time Integrations",
     tag: "04",
     description:
-      "Turning real-world needs into useful software, from payroll and invoice workflows to digital signage and real estate.",
+      "OpenAI-driven assistants, Agora video calling, Firebase real-time chat, Twilio SMS, and SendGrid email pipelines.",
   },
 ];
 
@@ -67,52 +70,9 @@ export type Project = {
   highlights: string[];
   size: "lg" | "md";
   accent: "amber" | "teal" | "ink";
-  resource?: {
-    label: string;
-    url: string;
-  };
 };
 
 export const projects: Project[] = [
-  {
-    id: "payroll-invoice",
-    name: "Automated Payroll & Intelligent Invoice Verification System",
-    category: "Payroll Automation & Intelligent Invoice Verification",
-    description:
-      "A multi-step invoice verification workflow that checks extracted invoice fields against purchase orders, validates discrepancies, and learns from verified historical invoices to reduce repetitive manual reviews.",
-    stack: [
-      "Python",
-      "LangGraph",
-      "RAG",
-      "LLM",
-      "OCR",
-      "Node.js",
-      "TypeScript",
-      "REST APIs",
-    ],
-    highlights: [
-      "Cross-checks OCR-extracted invoice fields against corresponding purchase orders",
-      "Runs 36 automated validation test cases to detect discrepancies",
-      "Uses RAG memory to index verified invoices and learn from similar historical records for high-confidence auto-approval",
-    ],
-    size: "lg",
-    accent: "amber",
-  },
-  {
-    id: "reach",
-    name: "REACH Media",
-    category: "BrightSign Digital Signage Platform",
-    description:
-      "A digital signage platform for BrightSign, including a migration from a legacy PHP codebase to a modern TypeScript stack.",
-    stack: ["TypeScript", "Node.js", "Jest", "IndexedDB", "REST APIs"],
-    highlights: [
-      "Migrated the legacy PHP platform to TypeScript",
-      '"Proof of Play" offline tracking with IndexedDB',
-      "Added Jest coverage alongside the migration",
-    ],
-    size: "md",
-    accent: "teal",
-  },
   {
     id: "bait",
     name: "BAIT",
@@ -129,36 +89,49 @@ export const projects: Project[] = [
     accent: "amber",
   },
   {
-    id: "ai-chef",
-    name: "AI Chef",
-    category: "Ingredient-Based Recipe & Video Assistant",
+    id: "reach",
+    name: "REACH Media",
+    category: "BrightSign Digital Signage Platform",
     description:
-      "An AI-powered culinary application that turns available household ingredients into tailored recipes with structured, step-by-step cooking instructions, then finds relevant cooking tutorials.",
-    stack: ["AI / LLM", "Node.js", "React.js", "YouTube API", "REST APIs"],
+      "Migrated a legacy PHP codebase to a modern TypeScript stack, improving type safety, maintainability, and developer velocity.",
+    stack: ["TypeScript", "Node.js", "Jest", "IndexedDB", "REST APIs"],
     highlights: [
-      "Generates recipes and structured cooking instructions from ingredients users have on hand",
-      "Retrieves and embeds matching step-by-step video tutorials through YouTube search",
+      "Full legacy PHP → TypeScript migration",
+      '"Proof of Play" offline tracking module on IndexedDB',
+      "Jest coverage added in lockstep with the rewrite",
+    ],
+    size: "md",
+    accent: "teal",
+  },
+  {
+    id: "vehya",
+    name: "Vehya.com",
+    category: "Automotive SaaS Platform",
+    description:
+      "Back-office automation for an automotive SaaS product reporting, notifications, and database performance work.",
+    stack: ["Node.js", "Express.js", "MySQL", "Twilio", "SendGrid"],
+    highlights: [
+      "Automated Excel reporting + SMS/email notifications",
+      "30% gain in back-office operational efficiency",
+      "Query & indexing rework cut API response times",
     ],
     size: "md",
     accent: "ink",
   },
   {
-    id: "university-bus",
-    name: "University Bus Transport Management System",
-    category: "Admin Web Panel & Student Mobile App",
+    id: "bypt",
+    name: "BYPT Hub",
+    category: "Internal Task Management System",
     description:
-      "Digitizes an offline university bus operation with a centralized online admin panel and student mobile app, replacing manual, paper-based workflows.",
-    stack: ["Admin Web Panel", "Mobile App", "Node.js", "Database", "REST APIs"],
+      "A responsive internal tool with a reusable component library and an end-to-end task management workflow.",
+    stack: ["React.js", "Node.js", "MongoDB", "REST APIs"],
     highlights: [
-      "Provides real-time route management, pass verification, and schedule tracking",
-      "Supports both university administrators and students through a unified platform",
+      "Reusable React component library across the platform",
+      "End-to-end task workflow with live status updates",
+      "State management for cross-team visibility",
     ],
     size: "md",
-    accent: "teal",
-    resource: {
-      label: "View system images",
-      url: "https://drive.google.com/file/d/17LYRWAgoge2t3n7xDJktLGOgDXaWmnHW/view?usp=sharing",
-    },
+    accent: "amber",
   },
 ];
 
@@ -166,11 +139,13 @@ export const experience = [
   {
     role: "Software Engineer",
     org: "ByPeople Technologies, Ahmedabad, Gujarat",
-    period: "Jun 2023 — May 2026",
+    period: "Jun 2023 — Present",
     points: [
-      "Contributed to an automated payroll and intelligent invoice verification system.",
-      "Worked on the REACH Media / BrightSign digital signage platform and the BAIT real-estate application.",
-      "Built full-stack and AI-powered applications using Python, Node.js, React, TypeScript, RAG, and LangGraph.",
+      "Integrated OpenAI's GPT APIs into a Node.js/Next.js real-estate app, lifting inquiry-flow engagement 40%.",
+      "Redesigned MongoDB/MySQL schemas and hot-path queries, cutting API response time ~30% across production endpoints.",
+      "Migrated a legacy PHP digital-signage platform to TypeScript/Node.js with Jest coverage to prevent regressions.",
+      "Built secure REST APIs with JWT auth and role-based access control for production web apps.",
+      "Shipped Agora video calling and Firebase real-time chat for virtual property tours and agent–client messaging.",
     ],
   },
   {
@@ -200,20 +175,31 @@ export const education = [
 ];
 
 export const competencies = [
-  "Designing AI-powered solutions with RAG and LangGraph",
-  "Building backend applications with Python and Node.js",
-  "Developing user-facing applications with React and TypeScript",
-  "Turning business workflows into practical software systems",
-  "Working across professional and personal end-to-end projects",
+  "Strong problem-solving, debugging & analytical thinking",
+  "Quick learner adapts fast to new stacks and tools",
+  "Disciplined about clean code, API design & architecture",
+  "Effective cross-functional collaboration & communication",
+  "End-to-end feature ownership, requirements to deployment",
+  "Comfortable in Agile/Scrum and remote-first teams",
 ];
 
 export const techStack = [
-  "Python",
-  "RAG",
-  "LangGraph",
+  "JavaScript",
   "TypeScript",
   "Node.js",
-  "React",
+  "Express.js",
+  "React.js",
+  "Next.js",
+  "Redux",
+  "MongoDB",
+  "MySQL",
+  "Jest",
+  "OpenAI",
+  "Firebase",
+  "Agora SDK",
+  "Twilio",
+  "SendGrid",
+  "Git",
 ];
 
 export const nav = [

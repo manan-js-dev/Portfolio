@@ -1,6 +1,5 @@
 import { projects } from "@/lib/data";
 import Reveal from "@/components/motion/reveal";
-import { ExternalLink } from "lucide-react";
 
 const accentText: Record<string, string> = {
   amber: "text-amber",
@@ -31,7 +30,7 @@ export default function Projects() {
         </Reveal>
         <Reveal>
           <h2 className="mb-14 max-w-xl font-display text-3xl font-semibold text-ink sm:text-4xl">
-            Professional work and personal projects.
+            Four production builds, four different problems.
           </h2>
         </Reveal>
 
@@ -61,46 +60,30 @@ export default function Projects() {
                   {p.description}
                 </p>
 
-                {p.highlights.length > 0 && (
-                  <ul className="mt-5 space-y-2">
-                    {p.highlights.map((h) => (
-                      <li
-                        key={h}
-                        className="flex gap-2.5 text-[13.5px] leading-relaxed text-ink-muted"
-                      >
-                        <span
-                          className={`mt-1.5 h-1 w-1 shrink-0 rounded-full ${accentText[p.accent]} bg-current`}
-                        />
-                        {h}
-                      </li>
-                    ))}
-                  </ul>
-                )}
-
-                {p.stack.length > 0 && (
-                  <div className="mt-6 flex flex-wrap gap-2 border-t border-base-border pt-5">
-                    {p.stack.map((s) => (
+                <ul className="mt-5 space-y-2">
+                  {p.highlights.map((h) => (
+                    <li
+                      key={h}
+                      className="flex gap-2.5 text-[13.5px] leading-relaxed text-ink-muted"
+                    >
                       <span
-                        key={s}
-                        className="eyebrow rounded-sm bg-base-raised px-2.5 py-1 text-[11px] text-ink-muted"
-                      >
-                        {s}
-                      </span>
-                    ))}
-                  </div>
-                )}
+                        className={`mt-1.5 h-1 w-1 shrink-0 rounded-full ${accentText[p.accent]} bg-current`}
+                      />
+                      {h}
+                    </li>
+                  ))}
+                </ul>
 
-                {p.resource && (
-                  <a
-                    href={p.resource.url}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-teal transition-colors hover:text-amber"
-                  >
-                    {p.resource.label}
-                    <ExternalLink size={14} />
-                  </a>
-                )}
+                <div className="mt-6 flex flex-wrap gap-2 border-t border-base-border pt-5">
+                  {p.stack.map((s) => (
+                    <span
+                      key={s}
+                      className="eyebrow rounded-sm bg-base-raised px-2.5 py-1 text-[11px] text-ink-muted"
+                    >
+                      {s}
+                    </span>
+                  ))}
+                </div>
               </div>
             </Reveal>
           ))}

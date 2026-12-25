@@ -1,4 +1,4 @@
-import { profile } from "@/lib/data";
+import { stats, profile } from "@/lib/data";
 import Reveal from "@/components/motion/reveal";
 
 export default function About() {
@@ -58,23 +58,35 @@ export default function About() {
               <div className="mt-6 border-t border-base-border pt-6 space-y-3">
                 <div className="flex items-center justify-between text-xs">
                   <span className="text-ink-muted">Experience</span>
-                  <span className="font-semibold text-amber">5+ Years</span>
+                  <span className="font-semibold text-amber">3.5+ Years</span>
                 </div>
                 <div className="flex items-center justify-between text-xs">
                   <span className="text-ink-muted">Core Stack</span>
                   <span className="text-ink font-medium">
-                    Python, Node.js, React, TypeScript
+                    Node.js, React.js, Next.js, TS
                   </span>
                 </div>
-                <div className="flex items-center justify-between gap-3 text-xs">
-                  <span className="shrink-0 text-ink-muted">AI Focus</span>
+                <div className="flex items-center justify-between text-xs">
+                  <span className="text-ink-muted">Methodology</span>
                   <span className="text-ink font-medium">
-                    RAG, LangGraph
+                    Agile / Scrum & SDLC
                   </span>
                 </div>
                 <div className="flex items-center justify-between text-xs">
                   <span className="text-ink-muted">Education</span>
                   <span className="text-ink font-medium">M.Sc. CA & IT</span>
+                </div>
+                <div className="flex items-center justify-between text-xs">
+                  <span className="text-ink-muted">Availability</span>
+                  <span className="text-amber font-medium">
+                    Open to Opportunities
+                  </span>
+                </div>
+                <div className="flex items-center justify-between text-xs">
+                  <span className="text-ink-muted">Notice Period</span>
+                  <span className="text-ink font-medium">
+                    Available to Join Immediately
+                  </span>
                 </div>
               </div>
 
@@ -83,16 +95,18 @@ export default function About() {
                   Specialties
                 </p>
                 <div className="flex flex-wrap gap-1.5">
-                  {["Python", "Node.js", "React", "TypeScript", "RAG", "LangGraph"].map(
-                    (skill) => (
-                      <span
-                        key={skill}
-                        className="rounded border border-amber/20 bg-amber/10 px-2 py-0.5 text-[11px] text-amber"
-                      >
-                        {skill}
-                      </span>
-                    )
-                  )}
+                  <span className="rounded bg-amber/10 px-2 py-0.5 text-[11px] text-amber border border-amber/20">
+                    REST APIs
+                  </span>
+                  <span className="rounded bg-amber/10 px-2 py-0.5 text-[11px] text-amber border border-amber/20">
+                    Firebase
+                  </span>
+                  <span className="rounded bg-amber/10 px-2 py-0.5 text-[11px] text-amber border border-amber/20">
+                    Agora SDK
+                  </span>
+                  <span className="rounded bg-amber/10 px-2 py-0.5 text-[11px] text-amber border border-amber/20">
+                    Jest Testing
+                  </span>
                 </div>
               </div>
             </div>
@@ -115,12 +129,13 @@ export default function About() {
             <Reveal delay={0.4}>
               <div className="mt-8 flex flex-wrap gap-3">
                 {[
-                  "Python",
                   "Node.js",
-                  "React",
                   "TypeScript",
-                  "RAG",
-                  "LangGraph",
+                  "Next.js",
+                  "React.js",
+                  "Express.js",
+                  "MongoDB",
+                  "MySQL",
                 ].map((t) => (
                   <span
                     key={t}

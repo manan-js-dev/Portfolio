@@ -27,9 +27,8 @@ export default function CTA() {
         </Reveal>
         <Reveal>
           <p className="mx-auto mt-6 max-w-md text-[15px] text-ink-muted">
-            I build full-stack and AI-powered applications with Python, Node.js,
-            React, TypeScript, RAG, and LangGraph. Get in touch to discuss a
-            role or project.
+            I&apos;m currently open to full-stack and backend-focused roles, and
+            freelance builds that need someone who can own a feature end to end.
           </p>
         </Reveal>
         <Reveal>
@@ -41,7 +40,7 @@ export default function CTA() {
               Say hello
             </a>
             <a
-              href={profile.resumeUrl}
+              href="/Manan_04_08_2026.pdf"
               download
               className="rounded-sm border border-base-border px-7 py-3.5 text-sm font-medium text-ink transition-colors hover:border-amber/50 hover:text-amber"
             >
